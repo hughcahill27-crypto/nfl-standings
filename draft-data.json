@@ -1,6 +1,6 @@
 {
-  "updated": "Source date unavailable; retrieved 2026-11-29 13:05 UTC",
-  "retrieved_at": "2026-11-29 13:05 UTC",
+  "updated": "Source date unavailable; retrieved 2026-11-29 18:58 UTC",
+  "retrieved_at": "2026-11-29 18:58 UTC",
   "rows": [
     [
       1,
@@ -114,7 +114,7 @@
       13,
       14,
       "HOU",
-      15.1,
+      15.0,
       "0%",
       "1%",
       "16%"
@@ -177,7 +177,7 @@
       20,
       17,
       "CLE",
-      17.9,
+      18.0,
       "0%",
       "<1%",
       "4%"
