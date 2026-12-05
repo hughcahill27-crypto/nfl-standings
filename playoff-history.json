@@ -335,12 +335,12 @@
       }
     },
     "13": {
-      "date": "2026-12-04",
-      "retrieved": "2026-12-05T07:50:08.941368+00:00",
+      "date": "2026-12-05",
+      "retrieved": "2026-12-05T13:43:49.601239+00:00",
       "teams": {
         "SF": {
           "playoff": "100%",
-          "division": "99.6%",
+          "division": "99.7%",
           "bye": "82.7%"
         },
         "BUF": {
@@ -351,41 +351,41 @@
         "KC": {
           "playoff": "99.5%",
           "division": "61.8%",
-          "bye": "4.0%"
+          "bye": "4.1%"
         },
         "JAX": {
           "playoff": "99.2%",
-          "division": "96.2%",
+          "division": "96.1%",
           "bye": "7.2%"
         },
         "CIN": {
           "playoff": "98.1%",
           "division": "80.5%",
-          "bye": "5.0%"
+          "bye": "5.1%"
         },
         "CHI": {
           "playoff": "96.8%",
           "division": "43.0%",
-          "bye": "9.8%"
+          "bye": "9.9%"
         },
         "DEN": {
           "playoff": "96.7%",
           "division": "38.2%",
-          "bye": "7.2%"
+          "bye": "7.1%"
         },
         "MIN": {
           "playoff": "94.2%",
-          "division": "29.2%",
-          "bye": "1.7%"
+          "division": "29.0%",
+          "bye": "1.6%"
         },
         "DET": {
-          "playoff": "91.7%",
-          "division": "27.5%",
-          "bye": "5.2%"
+          "playoff": "91.8%",
+          "division": "27.6%",
+          "bye": "5.3%"
         },
         "CAR": {
-          "playoff": "84.4%",
-          "division": "84.3%",
+          "playoff": "84.6%",
+          "division": "84.5%",
           "bye": "<0.1%"
         },
         "PIT": {
@@ -394,52 +394,52 @@
           "bye": "0.3%"
         },
         "NYG": {
-          "playoff": "81.4%",
+          "playoff": "81.6%",
           "division": "79.0%",
-          "bye": "0.5%"
+          "bye": "0.4%"
         },
         "NE": {
-          "playoff": "65.6%",
+          "playoff": "65.7%",
           "division": "0.6%",
           "bye": "<0.1%"
         },
         "LA": {
-          "playoff": "46.9%",
+          "playoff": "47.0%",
           "division": "0.3%",
           "bye": "<0.1%"
         },
         "SEA": {
-          "playoff": "43.7%",
+          "playoff": "43.8%",
           "division": "<0.1%",
           "bye": "0%"
         },
         "HOU": {
-          "playoff": "25.3%",
-          "division": "3.8%",
+          "playoff": "25.2%",
+          "division": "3.9%",
           "bye": "0%"
         },
         "CLE": {
-          "playoff": "24.8%",
+          "playoff": "24.7%",
           "division": "3.1%",
           "bye": "0%"
         },
         "WSH": {
-          "playoff": "20.6%",
+          "playoff": "20.5%",
           "division": "17.6%",
           "bye": "0%"
         },
         "GB": {
-          "playoff": "20.0%",
-          "division": "0.4%",
+          "playoff": "19.7%",
+          "division": "0.5%",
           "bye": "0%"
         },
         "TB": {
-          "playoff": "9.1%",
-          "division": "8.8%",
+          "playoff": "9.0%",
+          "division": "8.7%",
           "bye": "0%"
         },
         "LV": {
-          "playoff": "7.2%",
+          "playoff": "7.3%",
           "division": "<0.1%",
           "bye": "0%"
         },
@@ -454,7 +454,7 @@
           "bye": "0%"
         },
         "NO": {
-          "playoff": "2.8%",
+          "playoff": "2.7%",
           "division": "2.7%",
           "bye": "0%"
         },

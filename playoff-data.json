@@ -1,8 +1,170 @@
 {
   "source": "https://www.sports-king.com/nfl-playoff-odds.php",
-  "source_date": "December 4, 2026",
-  "retrieved": "2026-12-05T07:50:08.941368+00:00",
+  "source_date": "December 5, 2026",
+  "retrieved": "2026-12-05T13:43:49.601239+00:00",
   "teams": {
+    "SF": {
+      "playoff": "100%",
+      "division": "99.7%",
+      "bye": "82.7%"
+    },
+    "BUF": {
+      "playoff": "100%",
+      "division": "99.4%",
+      "bye": "76.3%"
+    },
+    "KC": {
+      "playoff": "99.5%",
+      "division": "61.8%",
+      "bye": "4.1%"
+    },
+    "JAX": {
+      "playoff": "99.2%",
+      "division": "96.1%",
+      "bye": "7.2%"
+    },
+    "CIN": {
+      "playoff": "98.1%",
+      "division": "80.5%",
+      "bye": "5.1%"
+    },
+    "CHI": {
+      "playoff": "96.8%",
+      "division": "43.0%",
+      "bye": "9.9%"
+    },
+    "DEN": {
+      "playoff": "96.7%",
+      "division": "38.2%",
+      "bye": "7.1%"
+    },
+    "MIN": {
+      "playoff": "94.2%",
+      "division": "29.0%",
+      "bye": "1.6%"
+    },
+    "DET": {
+      "playoff": "91.8%",
+      "division": "27.6%",
+      "bye": "5.3%"
+    },
+    "CAR": {
+      "playoff": "84.6%",
+      "division": "84.5%",
+      "bye": "<0.1%"
+    },
+    "PIT": {
+      "playoff": "82.9%",
+      "division": "16.3%",
+      "bye": "0.3%"
+    },
+    "NYG": {
+      "playoff": "81.6%",
+      "division": "79.0%",
+      "bye": "0.4%"
+    },
+    "NE": {
+      "playoff": "65.7%",
+      "division": "0.6%",
+      "bye": "<0.1%"
+    },
+    "LA": {
+      "playoff": "47.0%",
+      "division": "0.3%",
+      "bye": "<0.1%"
+    },
+    "SEA": {
+      "playoff": "43.8%",
+      "division": "<0.1%",
+      "bye": "0%"
+    },
+    "HOU": {
+      "playoff": "25.2%",
+      "division": "3.9%",
+      "bye": "0%"
+    },
+    "CLE": {
+      "playoff": "24.7%",
+      "division": "3.1%",
+      "bye": "0%"
+    },
+    "WSH": {
+      "playoff": "20.5%",
+      "division": "17.6%",
+      "bye": "0%"
+    },
+    "GB": {
+      "playoff": "19.7%",
+      "division": "0.5%",
+      "bye": "0%"
+    },
+    "TB": {
+      "playoff": "9.0%",
+      "division": "8.7%",
+      "bye": "0%"
+    },
+    "LV": {
+      "playoff": "7.3%",
+      "division": "<0.1%",
+      "bye": "0%"
+    },
+    "ATL": {
+      "playoff": "4.2%",
+      "division": "4.1%",
+      "bye": "0%"
+    },
+    "DAL": {
+      "playoff": "3.4%",
+      "division": "2.6%",
+      "bye": "0%"
+    },
+    "NO": {
+      "playoff": "2.7%",
+      "division": "2.7%",
+      "bye": "0%"
+    },
+    "PHI": {
+      "playoff": "0.9%",
+      "division": "0.8%",
+      "bye": "0%"
+    },
+    "BAL": {
+      "playoff": "0.4%",
+      "division": "<0.1%",
+      "bye": "0%"
+    },
+    "NYJ": {
+      "playoff": "0.3%",
+      "division": "0%",
+      "bye": "0%"
+    },
+    "IND": {
+      "playoff": "<0.1%",
+      "division": "0%",
+      "bye": "0%"
+    },
+    "MIA": {
+      "playoff": "0%",
+      "division": "0%",
+      "bye": "0%"
+    },
+    "TEN": {
+      "playoff": "0%",
+      "division": "0%",
+      "bye": "0%"
+    },
+    "LAC": {
+      "playoff": "0%",
+      "division": "0%",
+      "bye": "0%"
+    },
+    "ARI": {
+      "playoff": "0%",
+      "division": "0%",
+      "bye": "0%"
+    }
+  },
+  "previous": {
     "SF": {
       "playoff": "100%",
       "division": "99.6%",
@@ -126,168 +288,6 @@
     "PHI": {
       "playoff": "0.9%",
       "division": "0.8%",
-      "bye": "0%"
-    },
-    "BAL": {
-      "playoff": "0.4%",
-      "division": "<0.1%",
-      "bye": "0%"
-    },
-    "NYJ": {
-      "playoff": "0.3%",
-      "division": "0%",
-      "bye": "0%"
-    },
-    "IND": {
-      "playoff": "<0.1%",
-      "division": "0%",
-      "bye": "0%"
-    },
-    "MIA": {
-      "playoff": "0%",
-      "division": "0%",
-      "bye": "0%"
-    },
-    "TEN": {
-      "playoff": "0%",
-      "division": "0%",
-      "bye": "0%"
-    },
-    "LAC": {
-      "playoff": "0%",
-      "division": "0%",
-      "bye": "0%"
-    },
-    "ARI": {
-      "playoff": "0%",
-      "division": "0%",
-      "bye": "0%"
-    }
-  },
-  "previous": {
-    "SF": {
-      "playoff": "100%",
-      "division": "99.1%",
-      "bye": "82.6%"
-    },
-    "BUF": {
-      "playoff": "100%",
-      "division": "99.4%",
-      "bye": "76.6%"
-    },
-    "JAX": {
-      "playoff": "99.3%",
-      "division": "96.3%",
-      "bye": "7.6%"
-    },
-    "KC": {
-      "playoff": "98.3%",
-      "division": "50.5%",
-      "bye": "2.3%"
-    },
-    "CIN": {
-      "playoff": "98.2%",
-      "division": "80.7%",
-      "bye": "5.3%"
-    },
-    "DEN": {
-      "playoff": "96.7%",
-      "division": "49.4%",
-      "bye": "7.8%"
-    },
-    "CHI": {
-      "playoff": "96.2%",
-      "division": "43.3%",
-      "bye": "9.9%"
-    },
-    "MIN": {
-      "playoff": "93.4%",
-      "division": "28.8%",
-      "bye": "1.7%"
-    },
-    "DET": {
-      "playoff": "90.1%",
-      "division": "27.4%",
-      "bye": "5.1%"
-    },
-    "CAR": {
-      "playoff": "84.4%",
-      "division": "84.3%",
-      "bye": "<0.1%"
-    },
-    "PIT": {
-      "playoff": "82.7%",
-      "division": "16.2%",
-      "bye": "0.4%"
-    },
-    "NYG": {
-      "playoff": "81.3%",
-      "division": "79.2%",
-      "bye": "0.4%"
-    },
-    "NE": {
-      "playoff": "66.5%",
-      "division": "0.6%",
-      "bye": "<0.1%"
-    },
-    "LA": {
-      "playoff": "59.4%",
-      "division": "0.8%",
-      "bye": "0.4%"
-    },
-    "SEA": {
-      "playoff": "38.5%",
-      "division": "<0.1%",
-      "bye": "0%"
-    },
-    "HOU": {
-      "playoff": "25.3%",
-      "division": "3.7%",
-      "bye": "0%"
-    },
-    "CLE": {
-      "playoff": "24.8%",
-      "division": "3.2%",
-      "bye": "0%"
-    },
-    "WSH": {
-      "playoff": "19.8%",
-      "division": "17.5%",
-      "bye": "0%"
-    },
-    "GB": {
-      "playoff": "17.2%",
-      "division": "0.5%",
-      "bye": "0%"
-    },
-    "TB": {
-      "playoff": "9.0%",
-      "division": "8.8%",
-      "bye": "0%"
-    },
-    "LV": {
-      "playoff": "7.5%",
-      "division": "0.1%",
-      "bye": "0%"
-    },
-    "ATL": {
-      "playoff": "4.2%",
-      "division": "4.1%",
-      "bye": "0%"
-    },
-    "DAL": {
-      "playoff": "3.1%",
-      "division": "2.6%",
-      "bye": "0%"
-    },
-    "NO": {
-      "playoff": "2.8%",
-      "division": "2.8%",
-      "bye": "0%"
-    },
-    "PHI": {
-      "playoff": "0.8%",
-      "division": "0.7%",
       "bye": "0%"
     },
     "BAL": {
