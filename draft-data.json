@@ -1,6 +1,6 @@
 {
-  "updated": "Source date unavailable; retrieved 2026-12-14 13:59 UTC",
-  "retrieved_at": "2026-12-14 13:59 UTC",
+  "updated": "Source date unavailable; retrieved 2026-12-14 19:32 UTC",
+  "retrieved_at": "2026-12-14 19:32 UTC",
   "rows": [
     [
       1,
@@ -42,7 +42,7 @@
       5,
       6,
       "ATL",
-      6.8,
+      6.9,
       "<1%",
       "37%",
       "89%"
@@ -51,9 +51,9 @@
       6,
       8,
       "BAL",
-      8.0,
+      7.9,
       "<1%",
-      "21%",
+      "22%",
       "81%"
     ],
     [
@@ -62,7 +62,7 @@
       "IND",
       7.2,
       "<1%",
-      "31%",
+      "30%",
       "87%"
     ],
     [
