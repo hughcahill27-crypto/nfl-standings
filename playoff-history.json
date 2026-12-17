@@ -667,8 +667,8 @@
       }
     },
     "15": {
-      "date": "2026-12-16",
-      "retrieved": "2026-12-17T07:38:16.589803+00:00",
+      "date": "2026-12-17",
+      "retrieved": "2026-12-17T13:36:11.747276+00:00",
       "teams": {
         "SF": {
           "playoff": "100%",
@@ -678,51 +678,51 @@
         "BUF": {
           "playoff": "100%",
           "division": ">99.9%",
-          "bye": "70.7%"
+          "bye": "71.0%"
         },
         "JAX": {
-          "playoff": "99.9%",
+          "playoff": "99.8%",
           "division": "99.8%",
-          "bye": "5.6%"
+          "bye": "5.4%"
         },
         "CHI": {
           "playoff": "99.7%",
-          "division": "46.1%",
-          "bye": "4.9%"
+          "division": "46.0%",
+          "bye": "4.8%"
         },
         "MIN": {
-          "playoff": "99.6%",
-          "division": "33.1%",
+          "playoff": "99.7%",
+          "division": "33.5%",
           "bye": "0.5%"
         },
         "DEN": {
           "playoff": "99.3%",
-          "division": "65.0%",
-          "bye": "21.7%"
+          "division": "64.5%",
+          "bye": "21.5%"
         },
         "KC": {
-          "playoff": "98.1%",
-          "division": "35.0%",
+          "playoff": "98.2%",
+          "division": "35.5%",
           "bye": "0.5%"
         },
         "CIN": {
-          "playoff": "96.5%",
-          "division": "63.0%",
-          "bye": "1.5%"
+          "playoff": "96.4%",
+          "division": "63.3%",
+          "bye": "1.6%"
         },
         "DET": {
           "playoff": "95.5%",
-          "division": "20.8%",
+          "division": "20.5%",
           "bye": "1.3%"
         },
         "CAR": {
-          "playoff": "90.3%",
-          "division": "90.2%",
+          "playoff": "90.1%",
+          "division": "90.1%",
           "bye": "0%"
         },
         "PIT": {
-          "playoff": "83.8%",
-          "division": "22.6%",
+          "playoff": "84.0%",
+          "division": "22.4%",
           "bye": "<0.1%"
         },
         "NYG": {
@@ -731,38 +731,38 @@
           "bye": "0%"
         },
         "SEA": {
-          "playoff": "71.8%",
+          "playoff": "71.9%",
           "division": "0%",
           "bye": "0%"
         },
         "CLE": {
-          "playoff": "63.4%",
-          "division": "14.3%",
+          "playoff": "63.2%",
+          "division": "14.4%",
           "bye": "0%"
         },
         "NE": {
-          "playoff": "58.0%",
+          "playoff": "58.2%",
           "division": "<0.1%",
           "bye": "0%"
         },
         "WSH": {
-          "playoff": "25.7%",
+          "playoff": "25.8%",
           "division": "25.6%",
           "bye": "0%"
         },
         "LA": {
-          "playoff": "18.1%",
+          "playoff": "18.2%",
           "division": "0%",
           "bye": "0%"
         },
         "GB": {
-          "playoff": "14.5%",
+          "playoff": "14.2%",
           "division": "0%",
           "bye": "0%"
         },
         "TB": {
-          "playoff": "10.0%",
-          "division": "9.8%",
+          "playoff": "10.2%",
+          "division": "9.9%",
           "bye": "0%"
         },
         "DAL": {
@@ -776,11 +776,21 @@
           "bye": "0%"
         },
         "LV": {
-          "playoff": "0.3%",
+          "playoff": "0.4%",
           "division": "0%",
           "bye": "0%"
         },
         "BAL": {
+          "playoff": "<0.1%",
+          "division": "0%",
+          "bye": "0%"
+        },
+        "NYJ": {
+          "playoff": "<0.1%",
+          "division": "0%",
+          "bye": "0%"
+        },
+        "IND": {
           "playoff": "<0.1%",
           "division": "0%",
           "bye": "0%"
@@ -790,17 +800,7 @@
           "division": "<0.1%",
           "bye": "0%"
         },
-        "IND": {
-          "playoff": "<0.1%",
-          "division": "0%",
-          "bye": "0%"
-        },
         "MIA": {
-          "playoff": "0%",
-          "division": "0%",
-          "bye": "0%"
-        },
-        "NYJ": {
           "playoff": "0%",
           "division": "0%",
           "bye": "0%"
