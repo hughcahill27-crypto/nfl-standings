@@ -1,13 +1,13 @@
 {
-  "updated": "Source date unavailable; retrieved 2026-12-23 13:38 UTC",
-  "retrieved_at": "2026-12-23 13:38 UTC",
+  "updated": "Source date unavailable; retrieved 2026-12-23 22:52 UTC",
+  "retrieved_at": "2026-12-23 22:52 UTC",
   "rows": [
     [
       1,
       1,
       "MIA",
       1.5,
-      "64%",
+      "62%",
       ">99%",
       "100%"
     ],
@@ -16,7 +16,7 @@
       2,
       "LAC",
       2.2,
-      "34%",
+      "35%",
       "98%",
       "100%"
     ],
