@@ -999,8 +999,8 @@
       }
     },
     "17": {
-      "date": "2026-12-29",
-      "retrieved": "2026-12-30T07:07:10.468355+00:00",
+      "date": "2026-12-30",
+      "retrieved": "2026-12-30T19:51:22.695235+00:00",
       "teams": {
         "BUF": {
           "playoff": "100%",
@@ -1010,16 +1010,16 @@
         "SF": {
           "playoff": "100%",
           "division": "100%",
-          "bye": "85.7%"
+          "bye": "85.8%"
         },
         "JAX": {
           "playoff": "100%",
           "division": "100%",
-          "bye": "2.3%"
+          "bye": "2.4%"
         },
         "CHI": {
           "playoff": "100%",
-          "division": "57.8%",
+          "division": "57.9%",
           "bye": "8.3%"
         },
         "DET": {
@@ -1029,7 +1029,7 @@
         },
         "DEN": {
           "playoff": "100%",
-          "division": "85.8%",
+          "division": "85.7%",
           "bye": "0%"
         },
         "CAR": {
@@ -1039,16 +1039,16 @@
         },
         "KC": {
           "playoff": "99.9%",
-          "division": "14.2%",
+          "division": "14.3%",
           "bye": "0%"
         },
         "CIN": {
-          "playoff": "99.2%",
+          "playoff": "99.3%",
           "division": "93.2%",
           "bye": "0%"
         },
         "MIN": {
-          "playoff": "96.7%",
+          "playoff": "96.8%",
           "division": "0%",
           "bye": "0%"
         },
@@ -1058,28 +1058,28 @@
           "bye": "0%"
         },
         "PIT": {
-          "playoff": "86.1%",
-          "division": "3.3%",
+          "playoff": "85.9%",
+          "division": "3.2%",
           "bye": "0%"
         },
         "NE": {
-          "playoff": "83.7%",
+          "playoff": "83.8%",
           "division": "0%",
           "bye": "0%"
         },
         "NYG": {
-          "playoff": "82.6%",
-          "division": "82.6%",
+          "playoff": "82.5%",
+          "division": "82.5%",
           "bye": "0%"
         },
         "CLE": {
-          "playoff": "31.2%",
+          "playoff": "31.1%",
           "division": "3.6%",
           "bye": "0%"
         },
         "WSH": {
-          "playoff": "17.4%",
-          "division": "17.4%",
+          "playoff": "17.5%",
+          "division": "17.5%",
           "bye": "0%"
         },
         "GB": {
@@ -1088,7 +1088,7 @@
           "bye": "0%"
         },
         "LA": {
-          "playoff": "3.4%",
+          "playoff": "3.2%",
           "division": "0%",
           "bye": "0%"
         },
